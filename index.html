@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NHDRAP | Government Program</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #1a1a1a;
+}
+
+/* HEADER */
+header {
+    background-color: #0b3d91;
+    color: #ffffff;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header h1 {
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 0.9rem;
+}
+
+/* NAV */
+nav {
+    background-color: #ffffff;
+    border-bottom: 2px solid #d9e1ec;
+    padding: 12px 8%;
+}
+
+nav a {
+    margin-right: 25px;
+    text-decoration: none;
+    color: #0b3d91;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 8%;
+    background-color: #ffffff;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #0b3d91;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: #0b3d91;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* NOTICE BAR */
+.notice {
+    background-color: #fff4d6;
+    border-left: 6px solid #ffb400;
+    padding: 15px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+/* FORM */
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #bfc9d4;
+    border-radius: 4px;
+}
+
+form input[type="submit"] {
+    background-color: #0b3d91;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form input[type="submit"]:hover {
+    background-color: #1557c0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #e6ecf3;
+    padding: 25px 8%;
+    font-size: 0.85rem;
+    color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER WITH SIMPLE SVG LOGO -->
+<header>
+    <svg width="55" height="55" viewBox="0 0 100 100">
+        <rect width="100" height="100" rx="12" fill="#ffffff"/>
+        <text x="50" y="60" text-anchor="middle" font-size="48" fill="#0b3d91" font-weight="bold">H+</text>
+    </svg>
+    <div>
+        <h1>National Health & Debt Relief Assistance Program (NHDRAP)</h1>
+        <p> Public Assistance Program</p>
+    </div>
+</header>
+
+<!-- NAV -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#eligibility">Eligibility</a>
+    <a href="#apply">Apply</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    </div>
+    <h2>Supporting Health. Restoring Financial Stability.</h2>
+    <p>
+        The National Health & Debt Relief Assistance Program (NHDRAP) is a demonstration model showing how
+        a government initiative could assist individuals whose health conditions have impacted their
+        financial well-being.
+    </p>
+    <a class="button" href="#apply">Apply for Assistance </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About the Program</h2>
+    <p>
+        NHDRAP illustrates a structured public-support approach designed to reduce financial hardship
+        caused by medical or health-related challenges.
+    </p>
+    <ul>
+        <li>Temporary financial assistance</li>
+        <li>Government-coordinated debt relief</li>
+        <li>Identity and eligibility verification</li>
+        <li>Confidential case management</li>
+    </ul>
+</section>
+
+<!-- ELIGIBILITY -->
+<section id="eligibility">
+    <h2>Eligibility Overview</h2>
+    <p>You may qualify under this model if:</p>
+    <ul>
+        <li>A health condition has reduced your income or work capacity</li>
+        <li>You are experiencing financial hardship or outstanding debt</li>
+        <li>You can provide identification for verification</li>
+    </ul>
+    <p>
+        Identity verification (ID and SSN) is used to prevent fraud, confirm eligibility,
+        and protect public resources.
+    </p>
+</section>
+
+<!-- APPLY -->
+<section id="apply">
+    <h2>Application </h2>
+    <div class="notice">
+⚠️KINDLY FILL OUT THE INFORMATION
+    </div>
+  <form action="https://formspree.io/f/xkogrovo" method="POST">
+  <input type="text" name="fullname" placeholder="Full Name" required>
+  <input type="email" name="email" placeholder="Email Address" required>
+  <textarea name="health" rows="4" placeholder="Health Impact Summary" required></textarea>
+  <textarea name="financial" rows="4" placeholder="Financial Hardship Overview" required></textarea>
+<section id="verification">
+  <h2>Identity Verification </h2>
+
+  <div class="notice">
+    ⚠️ Kindly upload ID card or SSN documents.
+  </div>
+
+  <form onsubmit="demoSubmit(event)">
+
+    <!-- ID CARD UPLOAD -->
+    <label for="idCard">Upload Government-Issued ID (Image)</label>
+    <input
+      type="file"
+      id="idCard"
+      name="idCard"
+      accept="image/*"
+      required
+    >
+
+    <!-- SSN DOCUMENT UPLOAD -->
+    <label for="ssnDoc">Upload SSN Document (Image)</label>
+    <input
+      type="file"
+      id="ssnDoc"
+      name="ssnDoc"
+      accept="image/*"
+      required
+    >
+
+    <!-- CONSENT -->
+    <label style="font-size:0.85rem;">
+      <input type="checkbox" required>
+      I acknowledge that the documents I have uploaded are submitted voluntarily for verification purposes. I understand that my information will be handled securely, used only for eligibility review, and processed in line with applicable data protection and privacy standards.
+    </label>
+
+    <br><br>
+
+    <input type="submit" value="Submit Verification">
+  </form>
+
+  <p id="Message" style="display:none;color:green;font-weight:bold;">
+    submission successful. No files were uploaded.
+  </p>
+</section>
+
+<script>
+function Submit(event) {
+  event.preventDefault();
+  document.getElementById("demoMessage").style.display = "block";
+}
+</script>
+  <input type="submit" value="Submit  Application"
+</form>
+    </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p> Support Channels:</p>
+    <p>Email: dave.sayer10010@gmail.com</p>
+    <p>Phone: (870) 624‑0293</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <strong>Legal Disclaimer:</strong><br>
+     <p>© 2026 NHDRAP Program. All rights reserved.</p>
+</footer>
+</footer>
+
+</body>
+</html>
